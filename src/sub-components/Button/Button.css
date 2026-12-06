@@ -24,8 +24,17 @@
 }
 
 .TropicaMenuButton__icon {
+    position: relative;
     display: inline-flex;
     font-size: 1.5em;
+}
+
+.TropicaMenuButton__icon:has(.GyampoIcon) .TropicaMenuButton__loadingIcon {
+    visibility: hidden;
+}
+
+.TropicaMenuButton .GyampoIcon {
+    position: absolute;
 }
 
 .TropicaMenuButton__icon:not(:has(svg)) {

@@ -1,22 +1,17 @@
 import { Icon } from "@iconify/react";
-import { GyampoComponent, type GyampoBaseComponentProps } from "../GyampoComponent/GyampoComponent";
+import type { ComponentProps } from "react";
+import { classNameFrom } from "../GyampoComponent/GyampoComponent";
 import "./GyampoIcon.css";
-
-export type GyampoIconComponentProps = GyampoBaseComponentProps<{
-    icon: string
-}>;
 
 export type GyampoIconComponent = typeof GyampoIcon;
 
-export const GyampoIcon = (props: GyampoIconComponentProps) => {
-    const { icon, ...remainderProps } = props;
+export const GyampoIcon = (props: ComponentProps<"span"> & { icon: string }) => {
+    const { icon, className } = props;
 
-    return <GyampoComponent
-        {...remainderProps}
-        as="span"
-        className="Icon">
-
-        <Icon icon={icon} />
-
-    </GyampoComponent>;
+    return <Icon
+        className={classNameFrom([
+            "GyampoIcon",
+            className
+        ])}
+        icon={icon} />;
 }

@@ -1,3 +1,5 @@
+import threeDotsLoading from '@iconify-icons/eos-icons/three-dots-loading';
+import { Icon } from "@iconify/react/dist/offline";
 import type React from "react";
 import type { ReactElement } from "react";
 import { GyampoComponent, type GyampoBaseComponentProps } from "../../GyampoComponent/GyampoComponent";
@@ -56,7 +58,13 @@ export const TropicaMenuButton = (props: GyampoBaseComponentProps<TropicaMenuBut
                         "TropicaMenuButton__primaryIcon",
                         "TropicaMenuButton__icon"
                     ]} >
+
+                    <Icon
+                        className="TropicaMenuButton__loadingIcon"
+                        icon={threeDotsLoading} />
+
                     {PrimaryIcon}
+
                 </GyampoComponent>}
 
             {hasText
@@ -73,7 +81,13 @@ export const TropicaMenuButton = (props: GyampoBaseComponentProps<TropicaMenuBut
                         "TropicaMenuButton__secondaryIcon",
                         "TropicaMenuButton__icon"
                     ]} >
+
+                    <Icon
+                        className="TropicaMenuButton__loadingIcon"
+                        icon={threeDotsLoading} />
+
                     {SecondaryIcon}
+                    
                 </GyampoComponent>}
         </>}
     </GyampoComponent >

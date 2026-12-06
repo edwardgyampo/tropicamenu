@@ -1,8 +1,8 @@
-.Icon {
+.GyampoIcon {
     display: inline-flex;
 }
 
-.Icon svg {
+.GyampoIcon svg {
     width: 1em;
     height: 1em;
     outline: none;
