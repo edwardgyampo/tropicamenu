@@ -1,6 +1,6 @@
 # tropicamenu
 
-Created Tropicamenu, a nestable menu UI project, when I was first learning React.js. I've updated it with new features.
+A nestable menu UI project I created when I was first learning React.js. I've updated it with new features.
 
 Highlights:
 - JSON Menu Options.
