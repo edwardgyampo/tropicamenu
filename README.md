@@ -5,7 +5,7 @@ A nestable menu UI project I created when I was first learning React.js. I've up
 Highlights:
 - JSON Menu Options.
 - Tree-like Navigation.
-- Past\Future navigation trails.
+- Past/Future navigation trails.
 - Unlimited menu depth.
 - Quick reset.
 - Size & screen transitions.
