@@ -1,13 +1,13 @@
 # tropicamenu
 
-Created Tropicamenu, a nestable menu UI project, when I was first learning React.js. It supports tree-structured JSON options. I rewrote the core using a different approach to improve it with new features.
-
-Memories :)
+Created Tropicamenu, a nestable menu UI project, when I was first learning React.js. I've updated it with new features.
 
 Highlights:
 - JSON Menu Options.
 - Tree-like Navigation.
+- Past\Future navigation trails.
 - Unlimited menu depth.
+- Quick reset.
 - Size & screen transitions.
 - Debug mode via "debug" prop.
 
